@@ -1,14 +1,22 @@
 {
   "schema_version": 1,
-  "revision": "20261224T055422.664034Z",
+  "revision": "20261224T093429.197648Z",
   "plugins": [
     {
-      "module": "hello_tools",
-      "name": "工具箱同步示例",
+      "module": "camera_background_resolution_v9",
+      "name": "相机背景尺寸同步 V6 (Camera Background Resolution)",
+      "version": "1.7.2",
+      "kind": "module",
+      "package": "packages/camera_background_resolution_v9-1.7.2.zip",
+      "sha256": "195d3980d7863e431c145bdc5d090939c583c9064c37b8088786bbe3627c5993"
+    },
+    {
+      "module": "camera_bg_matcher",
+      "name": "相机背景图批量匹配 (Camera Background Matcher)",
       "version": "1.0.0",
-      "kind": "package",
-      "package": "packages/hello_tools-1.0.0.zip",
-      "sha256": "2f292796001be805ebe64fc8ab2619d6b2bd1f296e87a9404ce03b9218480f85"
+      "kind": "module",
+      "package": "packages/camera_bg_matcher-1.0.0.zip",
+      "sha256": "880582582f9ffee854e6e94a23b9e8efef620669a7f0b7a6bbbac8749d5c02b3"
     }
   ]
 }
