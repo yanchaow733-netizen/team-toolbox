@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "title": "元一的工具箱",
+  "categories": [
+    "常用",
+    "111",
+    "分"
+  ],
+  "entries": [
+    {
+      "module": "camera_background_resolution_v9",
+      "label": "相机背景尺寸同步 V6 (Camera Background Resolution)",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": true
+    },
+    {
+      "module": "camera_bg_matcher",
+      "label": "相机背景图批量匹配 (Camera Background Matcher)",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": true
+    },
+    {
+      "module": "deepseek_python_20260713_d19143",
+      "label": "创建摄像机标记",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": false
+    },
+    {
+      "module": "gemini_code_1791530547358",
+      "label": "PNG Alpha to Mesh with Material",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": false
+    },
+    {
+      "module": "gemini_code_1791601176308",
+      "label": "图像数据块重命名工具",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": true
+    }
+  ]
+}
