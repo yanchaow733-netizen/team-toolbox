@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "20261224T094820.457855Z",
+  "revision": "20261224T094937.557004Z",
   "plugins": [
     {
       "module": "camera_background_resolution_v9",
@@ -17,14 +17,6 @@
       "kind": "module",
       "package": "packages/camera_bg_matcher-1.0.0.zip",
       "sha256": "880582582f9ffee854e6e94a23b9e8efef620669a7f0b7a6bbbac8749d5c02b3"
-    },
-    {
-      "module": "deepseek_python_20260708_2c82c6",
-      "name": "Stone Crack Generator",
-      "version": "1.0",
-      "kind": "module",
-      "package": "packages/deepseek_python_20260708_2c82c6-1.0.zip",
-      "sha256": "af79b0461c29f8018abc6c4ddeda5a93fc7068cd8e6a6eb96b15272f77f96885"
     },
     {
       "module": "deepseek_python_20260713_d19143",
