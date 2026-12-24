@@ -1,5 +1,14 @@
 {
   "schema_version": 1,
-  "revision": "19700101T000000.000000Z",
-  "plugins": []
+  "revision": "20261224T055422.664034Z",
+  "plugins": [
+    {
+      "module": "hello_tools",
+      "name": "工具箱同步示例",
+      "version": "1.0.0",
+      "kind": "package",
+      "package": "packages/hello_tools-1.0.0.zip",
+      "sha256": "2f292796001be805ebe64fc8ab2619d6b2bd1f296e87a9404ce03b9218480f85"
+    }
+  ]
 }
