@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "20261224T094937.557004Z",
+  "revision": "20261225T062922.928092Z",
   "plugins": [
     {
       "module": "camera_background_resolution_v9",
@@ -41,6 +41,46 @@
       "kind": "module",
       "package": "packages/gemini_code_1791601176308-1.0.0.zip",
       "sha256": "191a728406ce9de7c5252051d2c379e404b0182767ef2a31bd5b61b8d89bd9b4"
+    },
+    {
+      "module": "gemini_code_1794897599743",
+      "name": "原点设置",
+      "version": "1.2.0",
+      "kind": "module",
+      "package": "packages/gemini_code_1794897599743-1.2.0.zip",
+      "sha256": "56ff73b91a5a54a76f3714ccab630a8a85f58e2c2cc8600adc30eae6751adf37"
+    },
+    {
+      "module": "gemini_code_1794910362987",
+      "name": "检索隐藏",
+      "version": "1.1.0",
+      "kind": "module",
+      "package": "packages/gemini_code_1794910362987-1.1.0.zip",
+      "sha256": "155a3b36420254b585af4c4f997efd05cf614277f1b7e526be23cf303914f4fa"
+    },
+    {
+      "module": "gemini_code_1795417848955",
+      "name": "随机材质视图颜色",
+      "version": "1.2",
+      "kind": "module",
+      "package": "packages/gemini_code_1795417848955-1.2.zip",
+      "sha256": "f173f399ffb9691e533f513826facca6c242020cf97f075aac1f7a7c788cbb90"
+    },
+    {
+      "module": "gemini_code_1797413441494",
+      "name": "一键发送贴图到PS",
+      "version": "1.1.0",
+      "kind": "module",
+      "package": "packages/gemini_code_1797413441494-1.1.0.zip",
+      "sha256": "21838c1d9207029b114996129fc2723177b020fed004f5d790a7341554666d65"
+    },
+    {
+      "module": "gemini_code_1797479077410",
+      "name": "Max 2024 to Blender 4.5 Bridge",
+      "version": "1.0.0",
+      "kind": "module",
+      "package": "packages/gemini_code_1797479077410-1.0.0.zip",
+      "sha256": "f6cfd4ab9eb8dc6b85e4757c2383d72449812d76143195706d27193359505996"
     }
   ]
 }

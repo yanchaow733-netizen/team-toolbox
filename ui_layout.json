@@ -3,8 +3,7 @@
   "title": "元一的工具箱",
   "categories": [
     "常用",
-    "111",
-    "分"
+    "隐藏饼菜单"
   ],
   "entries": [
     {
@@ -28,7 +27,7 @@
     {
       "module": "deepseek_python_20260713_d19143",
       "label": "创建摄像机标记",
-      "category": "常用",
+      "category": "隐藏饼菜单",
       "icon": "PLUGIN",
       "operator": "",
       "hidden": false,
@@ -37,7 +36,7 @@
     {
       "module": "gemini_code_1791530547358",
       "label": "PNG Alpha to Mesh with Material",
-      "category": "常用",
+      "category": "隐藏饼菜单",
       "icon": "PLUGIN",
       "operator": "",
       "hidden": false,
@@ -46,6 +45,51 @@
     {
       "module": "gemini_code_1791601176308",
       "label": "图像数据块重命名工具",
+      "category": "隐藏饼菜单",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": false
+    },
+    {
+      "module": "gemini_code_1794897599743",
+      "label": "原点设置",
+      "category": "隐藏饼菜单",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": false
+    },
+    {
+      "module": "gemini_code_1794910362987",
+      "label": "检索隐藏",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": true
+    },
+    {
+      "module": "gemini_code_1795417848955",
+      "label": "随机材质视图颜色",
+      "category": "隐藏饼菜单",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": false
+    },
+    {
+      "module": "gemini_code_1797413441494",
+      "label": "一键发送贴图到PS",
+      "category": "隐藏饼菜单",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": false
+    },
+    {
+      "module": "gemini_code_1797479077410",
+      "label": "Max 2024 to Blender 4.5 Bridge",
       "category": "常用",
       "icon": "PLUGIN",
       "operator": "",
