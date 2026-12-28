@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "20261225T062922.928092Z",
+  "revision": "20261228T033943.671699Z",
   "plugins": [
     {
       "module": "camera_background_resolution_v9",
