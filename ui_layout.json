@@ -91,7 +91,7 @@
       "show_in_pie": true
     },
     {
-      "module": "camera_background_resolution",
+      "module": "init_1",
       "label": "相机背景尺寸同步 V6 (Camera Background Resolution)",
       "category": "常用",
       "icon": "PLUGIN",
