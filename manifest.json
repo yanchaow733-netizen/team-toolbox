@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "20261228T064227.149045Z",
+  "revision": "20261228T100017.738974Z",
   "plugins": [
     {
       "module": "camera_bg_matcher",
@@ -73,14 +73,6 @@
       "kind": "module",
       "package": "packages/gemini_code_1797479077410-1.0.0.zip",
       "sha256": "f6cfd4ab9eb8dc6b85e4757c2383d72449812d76143195706d27193359505996"
-    },
-    {
-      "module": "init_2",
-      "name": "相机背景尺寸同步 V6 (Camera Background Resolution)",
-      "version": "1.8.1",
-      "kind": "module",
-      "package": "packages/init_2-1.8.1.zip",
-      "sha256": "28423d1131d94426c62d702906a777948628cbb56f17ce02b71172082b7a4bf2"
     }
   ]
 }
