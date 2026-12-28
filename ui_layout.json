@@ -10,15 +10,6 @@
   ],
   "entries": [
     {
-      "module": "camera_background_resolution_v9",
-      "label": "相机背景尺寸同步 V6 (Camera Background Resolution)",
-      "category": "常用",
-      "icon": "PLUGIN",
-      "operator": "",
-      "hidden": false,
-      "show_in_pie": true
-    },
-    {
       "module": "camera_bg_matcher",
       "label": "相机背景图批量匹配 (Camera Background Matcher)",
       "category": "常用",
@@ -93,6 +84,15 @@
     {
       "module": "gemini_code_1797479077410",
       "label": "Max 2024 to Blender 4.5 Bridge",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": true
+    },
+    {
+      "module": "camera_background_resolution",
+      "label": "相机背景尺寸同步 V6 (Camera Background Resolution)",
       "category": "常用",
       "icon": "PLUGIN",
       "operator": "",
