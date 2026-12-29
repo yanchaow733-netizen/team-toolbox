@@ -84,11 +84,11 @@
     {
       "module": "gemini_code_1797479077410",
       "label": "Max 2024 to Blender 4.5 Bridge",
-      "category": "常用",
+      "category": "隐藏饼菜单",
       "icon": "PLUGIN",
       "operator": "",
       "hidden": false,
-      "show_in_pie": true
+      "show_in_pie": false
     }
   ]
 }
