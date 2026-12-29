@@ -5,7 +5,9 @@
     "常用",
     "隐藏饼菜单"
   ],
-  "collapsed_categories": [],
+  "collapsed_categories": [
+    "隐藏饼菜单"
+  ],
   "entries": [
     {
       "module": "camera_bg_matcher",
