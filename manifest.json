@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "revision": "20261228T100017.738974Z",
+  "revision": "20261229T062952.986487Z",
   "plugins": [
+    {
+      "module": "Camera_Background_Resolution_V9_IndirectOnly_Alpha",
+      "name": "相机背景尺寸同步 V9 分层增强版 (Camera Background Resolution)",
+      "version": "1.9.6",
+      "kind": "package",
+      "package": "packages/Camera_Background_Resolution_V9_IndirectOnly_Alpha-1.9.6.zip",
+      "sha256": "2674b07a936136a44c8a3289e9558f654f61bb3d2c2d7c9392f635211e90fd8e"
+    },
     {
       "module": "camera_bg_matcher",
       "name": "相机背景图批量匹配 (Camera Background Matcher)",

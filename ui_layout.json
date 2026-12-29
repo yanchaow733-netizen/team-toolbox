@@ -89,6 +89,15 @@
       "operator": "",
       "hidden": false,
       "show_in_pie": false
+    },
+    {
+      "module": "Camera_Background_Resolution_V9_IndirectOnly_Alpha",
+      "label": "相机背景尺寸同步 V9 分层增强版 (Camera Background Resolution)",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": true
     }
   ]
 }
