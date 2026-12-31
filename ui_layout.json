@@ -98,6 +98,15 @@
       "operator": "",
       "hidden": false,
       "show_in_pie": true
+    },
+    {
+      "module": "drop_objects_to_surface_blender45",
+      "label": "一键落地 Pro",
+      "category": "常用",
+      "icon": "PLUGIN",
+      "operator": "",
+      "hidden": false,
+      "show_in_pie": true
     }
   ]
 }

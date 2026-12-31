@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "20261229T062952.986487Z",
+  "revision": "20261231T062251.200566Z",
   "plugins": [
     {
       "module": "Camera_Background_Resolution_V9_IndirectOnly_Alpha",
@@ -25,6 +25,14 @@
       "kind": "module",
       "package": "packages/deepseek_python_20260713_d19143-1.1.zip",
       "sha256": "8d71396e2410252281851d1d5016a1e69d6dc25812cd9548f9eaeb59228deff3"
+    },
+    {
+      "module": "drop_objects_to_surface_blender45",
+      "name": "一键落地 Pro",
+      "version": "2.1.0",
+      "kind": "module",
+      "package": "packages/drop_objects_to_surface_blender45-2.1.0.zip",
+      "sha256": "bb5f4b709d7d76a7b7980534c27e5a482346f8aaeba58d97e8a82c830506e63d"
     },
     {
       "module": "gemini_code_1791530547358",
