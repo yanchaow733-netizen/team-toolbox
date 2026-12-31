@@ -5,9 +5,7 @@
     "常用",
     "隐藏饼菜单"
   ],
-  "collapsed_categories": [
-    "隐藏饼菜单"
-  ],
+  "collapsed_categories": [],
   "entries": [
     {
       "module": "camera_bg_matcher",
@@ -21,7 +19,7 @@
     {
       "module": "deepseek_python_20260713_d19143",
       "label": "创建摄像机标记",
-      "category": "隐藏饼菜单",
+      "category": "常用",
       "icon": "PLUGIN",
       "operator": "",
       "hidden": false,
